@@ -8,3 +8,7 @@ Welcome to the LMD-dhis2 wiki!
 - Run docker locally
 - Access local site at http://localhost:8080/dhis-web-commons/security/login.action
 
+
+### Adding new org units
+- Run this OpenFn job against server: https://github.com/dsurrao/LMD-dhis2/blob/main/openfn/save-orgunits-to-dhis2/expression.js
+- In DHIS2, add user permissions for data entry for above org units
