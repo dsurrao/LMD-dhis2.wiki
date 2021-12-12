@@ -31,7 +31,7 @@ The MSR header fields saved in these columns are: CHA ID, CHSS ID, District, Fac
 
 QA can be performed to ensure that these pairs of columns have the same values:
 - `cha_id`, `dhis_header_cha_id`
-- `chss_id`, `dhis_header_chss_id
+- `chss_id`, `dhis_header_chss_id`
 - `district`, `dhis_header_district`
 - `health_facility`, `dhis_health_facility`
 - `month_reported`, `dhis_month_reported`
