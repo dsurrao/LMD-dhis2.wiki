@@ -24,3 +24,21 @@ Fetches organization units from MySQL database. Run manually. This triggers the 
 #### Save org units to DHIS2
 Creates organization units in DHIS2 with data fetched using `Fetch org units from lastmile_ncha`.
 
+## Database updates
+This [script](https://github.com/dsurrao/LMD-dhis2/blob/main/openfn/db/de_cha_monthly_service_report_modifcations.sql) adds new columns to the `de_cha_monthly_service_report` table.
+
+The MSR header fields saved in these columns are: CHA ID, CHSS ID, District, Facility, Report Month, Report Year
+
+QA can be performed to ensure that these pairs of columns have the same values:
+- `cha_id`, `dhis_header_cha_id`
+- `chss_id`, `dhis_header_chss_id
+- `district`, `dhis_header_district`
+- `health_facility`, `dhis_health_facility`
+- `month_reported`, `dhis_month_reported`
+- `year_reported, `dhis_year_reported`
+
+The other columns are:
+- `meta_last_edit_user`: the most recent DHIS2 user who edited that MSR
+- `valid`: form data is valid if at least one field is not empty
+- `meta_update_date_time`: auto-generated datetime value
+
