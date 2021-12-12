@@ -42,3 +42,12 @@ The other columns are:
 - `valid`: form data is valid if at least one field is not empty
 - `meta_update_date_time`: auto-generated datetime value
 
+## Migrating to a production DHIS2 instance
+Research needs to be done to see if DHIS2 metadata from the demo server instance can be exported and then imported into the target production server. 
+
+This is essential to preserve metadata identifiers for data elements referenced in the scripts, e.g., in the [msr-save-to-mysql](https://github.com/dsurrao/LMD-dhis2/blob/main/openfn/msr-save-to-mysql/expression.js) script, this is a sample of data element codes used internally by the DHIS2 server:
+- `1_2_a_routine_household_visits`: `Aix5nQuHZZ7`
+- `1_2_b_births_community_home`: `zCnimxEoDLw` 
+- `1_2_c_births_facility`: `m0hhusfnr83`
+
+
