@@ -35,7 +35,7 @@ QA can be performed to ensure that these pairs of columns have the same values:
 - `district`, `dhis_header_district`
 - `health_facility`, `dhis_health_facility`
 - `month_reported`, `dhis_month_reported`
-- `year_reported, `dhis_year_reported`
+- `year_reported`, `dhis_year_reported`
 
 The other columns are:
 - `meta_last_edit_user`: the most recent DHIS2 user who edited that MSR
